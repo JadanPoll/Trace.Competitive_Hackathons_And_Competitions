@@ -2,7 +2,7 @@
 
 ![Three-stage operational loop](Assets/Operational.svg)
 
-Study the behavior that produces expert outcomes, not just the outcomes. Work from observable evidence to explanations, then from explanations to independent competence.
+Expand the field of imaginable and attainable competence. Discover people, teams and institutions worth emulating; observe how they operate, explore the range of their roles and capabilities, and reconstruct how they got there. Personal evaluation is optional, never the purpose or a prerequisite.
 
 ## 1. Reference — Observational foundation
 
@@ -11,18 +11,18 @@ Begin with something that provokes the desire to acquire a particular operationa
 | Operation | Purpose |
 |---|---|
 | Seed reference | Identify compelling high-level operational behavior. |
-| Horizontal enrichment | Find different people demonstrating comparable capabilities. |
-| Vertical enrichment | Find demonstrations across different competence levels. |
+| Horizontal enrichment | Find different people, roles, environments and approaches; compare comparable capabilities and discover distinct ones. |
+| Vertical enrichment | Find demonstrations across competence levels and accounts of actual developmental trajectories. |
 | Contrastive enrichment | Find failures, inefficient approaches and negative examples. |
 | Evidence localization | Identify specific timestamps, exchanges, decisions or artifacts worth investigating. |
 
 Horizontal enrichment separates **invariants from idiosyncrasies**; vertical enrichment exposes competence gradients; contrastive enrichment reveals what to unlearn. A reference may demonstrate different levels on different dimensions. Do not infer a person's global competence from a clip, reputation or outcome.
 
-Prefer real, unedited or context-rich performances over rehearsed explanations when investigating tempo, search and recovery. Record task constraints, prior familiarity and editing when they matter. A seed is useful before enrichment is complete; enrich when it changes the breakdown or subsequent probes.
+Prefer real, unedited or context-rich performances over rehearsed explanations when investigating tempo, search and recovery. Record task constraints, prior familiarity and editing when they matter. A seed is useful before enrichment is complete; enrich when it reveals a consequential behavior, role, pathway or possibility.
 
 Record a link, the behavior of interest, and, once inspected, relevant evidence (timestamps, quotes, actions or artifacts). Label uninspected references and uncertain interpretations explicitly. Negative examples should be grounded in actual ineffective behavior under relevant constraints, not caricatures.
 
-## 2. Breakdown — Reverse-engineering operational competence
+## 2. Breakdown — Map the competence landscape
 
 Examine what someone actually does with what they know. Use these dimensions as investigative lenses, not mandatory fields.
 
@@ -42,11 +42,23 @@ For consequential claims, distinguish **observed behavior**, **inferred mechanis
 
 Look for consequential transitions: what an expert does that a weaker performer does not, what the expert no longer needs to do, and what changes under novel constraints.
 
+### Horizontal and vertical landscapes
+
+| Lens | What to discover |
+|---|---|
+| Horizontal: operational forms | Different ways of being excellent, including specialists, generalists, architects, builders, researchers, organizers and collaborators. |
+| Horizontal: ecosystems | Roles, team structures, institutional contexts, domains, product categories and organizational scales. |
+| Vertical: capability progression | What becomes possible at successive levels of scope, independence, judgment and fluency; include negative and fragile behaviors when revealing. |
+| Vertical: actual trajectories | How people acquired capabilities through education, self-study, employment, mentorship, ambitious projects, collaboration, setbacks and repeated exposure. |
+| Enabling conditions | Timing, luck, access, networks, money, institutional support, prior experience, constraints and opportunity. |
+
+Distinguish title, capability, influence, project scale and commercial outcome; they are related but not interchangeable. Progression branches and can involve lateral moves, nonlinear leaps or reversals. Use personal accounts, project histories, career ladders and postmortems alongside observed performance. Retrospective self-reports are evidence of reported experience, not proof of causal necessity. Compare unsuccessful paths when accessible without making exhaustive validation a gate.
+
 ### Competence ladder
 
 ![Illustrative five-level ladder](Assets/Competence_Ladder.svg)
 
-Levels are behavioral anchors for a particular dimension and task family, not a universal ranking of people.
+Levels are optional descriptive anchors for a particular dimension and task family, not a universal ranking of people, career titles or the primary purpose of the project.
 
 | Level | Anchor | Illustrative algorithmic problem recognition |
 |---|---|---|
@@ -56,34 +68,25 @@ Levels are behavioral anchors for a particular dimension and task family, not a 
 | 2 | Fragile | Relies heavily on surface similarity to previously solved problems. |
 | 1 | Counterproductive | Starts implementing without identifying constraints or investigating feasibility. |
 
-The example is provisional, not an empirically calibrated rubric. Discover domain-specific anchors through comparative references and actual outcomes; do not force five distinguishable levels if evidence supports fewer. Leave insufficient evidence unscored. Lower levels identify behaviors to change, not personal identities. Speed only counts when accuracy, context and outcomes justify it.
+The example is provisional, not an empirically calibrated rubric. Discover domain-specific anchors through comparative references and actual outcomes; do not force five distinguishable levels if evidence supports fewer. Leave insufficient evidence unlabeled. Lower levels expose behaviors to avoid, not personal identities. Speed only counts when accuracy, context and outcomes justify it.
 
-## 3. Generative — Competence acquisition
+## 3. Generative — Expand possible trajectories
 
-Turn the breakdown into novel situations that elicit the behavior of interest. Predict how different competence levels might respond **before** administering a challenge; keep the rubric separate from the prompt when revealing it would cue the answer.
+Use the observed landscape to imagine and discover more ways to develop, operate and contribute. This is not a personal assessment system. Generate possibilities before narrowing them to any one plan.
 
-| Generated activity | What it reveals |
+| Generative activity | Purpose |
 |---|---|
-| Interview questions | Conceptual depth and explanatory ability. |
-| Prediction exercises | Whether you anticipate expert decisions. |
-| Think-aloud challenges | Observable reasoning and search process. |
-| Timed challenges | Fluency and cognitive bottlenecks under comparable conditions. |
-| Unfamiliar problems | Transfer beyond memorized patterns. |
-| Adversarial examples | Fragile assumptions and blind spots. |
-| Simulated expert conversations | Communication, abstraction and responsiveness. |
-| Failure diagnosis | Recognition of errors and ability to recover. |
+| Ambitious project ideas | Discover projects that could expose someone to a cluster of capabilities (e.g. an OS, browser, app or game). |
+| Alternative pathways | Explore formal education, self-directed work, employment, open-source participation, mentorship and entrepreneurial paths. |
+| Experience sequences | Identify plausible transitions, prerequisites and opportunities for progressively broader exposure. |
+| Role and ecosystem exploration | Generate questions that reveal unfamiliar specializations, studios, teams and institutions. |
+| Prediction and interview questions | Anticipate operational behavior, understand decisions and learn from practitioners. |
+| Simulated conversations or challenges | Optionally experience a class of work directly; not mandatory tests or ratings. |
+| Reference discovery | Identify people and cases that could expand or challenge the existing landscape. |
 
-A challenge should specify the situation, task and constraints, target capability, predicted behaviors at relevant levels, and what evidence distinguishes them. Do not confuse a verbal claim of skill with demonstrated performance.
+Distinguish documented trajectories from generated possibilities. A role model's path is an existence example, not a prescription or a guarantee; consider how circumstances and access change the feasibility of a route. Preserve competing paths rather than forcing a single ladder.
 
-After a response or demonstration:
-- Record the actual response or relevant artifact, including timing only when measured and meaningful.
-- Compare it with the predicted behaviors and outcomes; identify concrete shortcomings, strengths and alternative explanations.
-- Segment the next development goals by capability. Prefer the smallest consequential transition with a clear demonstration criterion.
-- Generate fresh probes after practice; test independent transfer rather than repetition of observed examples. Revise references, explanations or rubrics when evidence contradicts them.
-
-Example (illustrative, not an assessment): improve search-space pruning from level 2 to level 3 by practicing constraint-based elimination before implementation. Success criterion: demonstrate the behavior on unfamiliar problems without prompting while retaining correctness.
-
-The benchmark is not imitation of a reference but independently producing comparably effective behavior in new situations. Distinguish knowing, explaining, predicting and operating.
+Personal practice, self-assessment and development goals may be added when desired, but do not require scoring, tests, evaluation rubrics or assessments of the reader. The default output is a richer field of possible competence, compelling role models, and concrete ways to explore it.
 
 ## Repository contract
 
@@ -101,4 +104,4 @@ Use the same domain/topic stem for related stages; add only files with material 
 
 This convention follows the [FKEN.Ecosystem structure](https://github.com/JadanPoll/FKEN.Ecosystem/blob/main/STRUCTURE.md): prefixes provide lexical grouping, links express relationships, and sparse directories should not masquerade as intellectual categories.
 
-Keep private personal evaluations out of public repositories unless deliberately approved for publication.
+Keep any optional private reflections or evaluations out of public repositories unless deliberately approved for publication.

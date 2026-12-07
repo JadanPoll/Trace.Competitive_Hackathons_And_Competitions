@@ -12,4 +12,4 @@ How do high-performing competitors recognize a useful problem representation, se
 
 Enrich with independently observed performances on similar tasks, including contrasting competence levels and failures. Localize evidence before drawing conclusions or constructing calibrated level anchors. See [Operational.md](../Operational.md).
 
-No breakdown or generative exercises have been established for this seed yet.
+No breakdown or generative exploration has been established for this seed yet.
