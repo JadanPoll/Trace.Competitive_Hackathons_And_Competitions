@@ -6,7 +6,7 @@
 | Arjun Dasari | [YouTube](https://www.youtube.com/watch?v=cC6T4I2BRl4) | Watched |
 | Ryker | [YouTube](https://www.youtube.com/watch?v=vL_A7GCLd5U) | Watched |
 | Amey Mishra | [YouTube](https://www.youtube.com/watch?v=ypSiJf5eSdo) | Watched |
-| Umit | [YouTube](https://www.youtube.com/watch?v=ypSiJf5eSdo) | Watched |
+| Umit | [YouTube](https://www.youtube.com/watch?v=SsYbT_QA9zc) | Watched |
 | Niam | [YouTube](https://www.youtube.com/watch?v=BjG2tI5F9rI) | Watched |
 | david | [YouTube](https://www.youtube.com/watch?v=0O46GrNKp1E) | Watched |
 | oliver boswell | [YouTube](https://www.youtube.com/watch?v=N_p3qPMR6JU) | Watched |
