@@ -1,6 +1,6 @@
 # Engineering — Frontier Challenges
 
-Frontier challenges are competitions or coordinated programs in which teams must advance capability under difficult, real-world constraints. They can expose systems engineering, research, field testing, autonomy, reliability and integration at scales beyond ordinary student competitions.
+Frontier challenges are competitions or coordinated programs in which teams must advance capability under difficult, real-world constraints. They expose systems engineering, research, field testing, autonomy, reliability and integration at scales beyond ordinary student competitions.
 
 ## Seed references
 
@@ -8,7 +8,11 @@ Frontier challenges are competitions or coordinated programs in which teams must
 |---|---|---|
 | [DARPA Subterranean Challenge](https://www.darpa.mil/research/challenges/subterranean) | Autonomous systems mapping and navigating underground environments; mobility, perception, autonomy, networking and multi-robot coordination. The competition is complete, so treat it as an archived case. | Reference |
 | [DARPA SubT program](https://www.darpa.mil/research/programs/darpa-subterranean-challenge) | Program-level challenge framing and technical problem decomposition. | Reference |
-| [SubT final event overview](https://www.darpa.mil/research/challenges/subterranean) | Teams and final-event context. Pair with team-specific technical reports and field footage. | Reference |
+| [Teams Move-In Day at the DARPA SubT Final Event](https://www.youtube.com/watch?v=2JBiY8CMFPA) · DARPAtv | Team garages, last-minute robot preparation and event logistics before the final. | Uninspected |
+| [DARPA Subterranean Challenge — Mapping](https://www.youtube.com/watch?v=Yc4oTtDhuFQ) · DARPAtv | A concrete technical capability and its importance to competition performance. | Uninspected |
+| [Team CERBERUS: Technical Approach and Lessons Learned](https://youtu.be/himJeiOUY-Q) | Team's own account of legged/aerial robots, mapping, localization, exploration planning, artifact detection and communications. | Uninspected |
+| [DARPA Subterranean Challenge Final Event — Part 1](https://www.dvidshub.net/video/814881/darpa-hosts-subterranean-challenge-final-event-part-1) | Long-form final-event footage, including virtual prize and physical systems competition rounds. | Uninspected |
+| [DARPA Subterranean Challenge Final Event — Part 2](https://www.dvidshub.net/video/814892/darpa-hosts-subterranean-challenge-final-event-part-2) | Continuation of the final-event coverage. | Uninspected |
 
 ## Investigative questions
 
