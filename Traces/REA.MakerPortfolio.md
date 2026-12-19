@@ -10,3 +10,5 @@ zahid issa - https://www.youtube.com/watch?v=i0tWDvW7Dys (watched)
 Juan Torres - https://www.youtube.com/watch?v=xCAhdus_TPU (watched)
 Chaeyun Jung - https://www.youtube.com/watch?v=IyDp4R_OC9I (watched)
 Ethan Gao - https://www.youtube.com/watch?v=EyAobHrquhg (watched?)
+Aileen Marie - https://www.youtube.com/watch?v=exFLgmyEwjY (rewatch)
+Alivia Chen - https://www.youtube.com/watch?v=PKPuBuUgRZY
