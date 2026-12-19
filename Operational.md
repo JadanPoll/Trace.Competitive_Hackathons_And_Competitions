@@ -52,6 +52,13 @@ Look for consequential transitions: what an expert does that a weaker performer 
 | Vertical: actual trajectories | How people acquired capabilities through education, self-study, employment, mentorship, ambitious projects, collaboration, setbacks and repeated exposure. |
 | Enabling conditions | Timing, luck, access, networks, money, institutional support, prior experience, constraints and opportunity. |
 
+**Sample the field, not just the podium.** For each competition or ecosystem, deliberately seek:
+- winners and finalists, but also middle-of-field participants, early exits, non-submitters and teams that struggled to finish;
+- the roles around competitors: coaches, mentors, technical leads, judges, organizers, volunteers, sponsors and support staff;
+- the work between visible milestones: preparation, practice, design reviews, failed prototypes, debugging, coordination, recovery and retrospectives.
+
+These are not merely consolation cases. They reveal the distribution of approaches, common bottlenecks, hidden support structures, selection effects and the difference between a rare winning strategy and a robust way to operate. Compare cases under similar constraints where possible; a loss is not automatically evidence of poor competence, just as a win is not proof of a sound process.
+
 Distinguish title, capability, influence, project scale and commercial outcome; they are related but not interchangeable. Progression branches and can involve lateral moves, nonlinear leaps or reversals. Use personal accounts, project histories, career ladders and postmortems alongside observed performance. Retrospective self-reports are evidence of reported experience, not proof of causal necessity. Compare unsuccessful paths when accessible without making exhaustive validation a gate.
 
 ### Competence ladder
