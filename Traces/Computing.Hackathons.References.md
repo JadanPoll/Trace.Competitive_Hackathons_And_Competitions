@@ -1,19 +1,27 @@
 # Computing — Hackathons
 
+## General
+
 | Reference | Description | Status |
 |---|---|---|
-| [Inside the World's Biggest Hackathon — Cal Hacks 2025](https://www.youtube.com/watch?v=3PD-vQbpwA8) · freeCodeCamp | Large collegiate hackathon; participants, team formation, mentoring, volunteering, sponsorship, logistics and demos. | Uninspected |
-| [Inside a Hong Kong Hackathon](https://www.youtube.com/watch?v=FVN0t1vb7k8) · freeCodeCamp | International 24-hour hackathon; teams, judging, finalists and organizers. | Uninspected |
-| [I Won First Place at a Hackathon! Building an App in 7 hours](https://www.youtube.com/watch?v=GNcqD1FEGRo) · Jake Kang | One team's ideation, development, breakdowns, submission and judging. | Uninspected |
-| [LA Hacks — official site](https://www.lahacks.com/) | Event information, mission and participation. | Uninspected |
-| [LA Hacks FAQ](https://www.lahacks.com/faq) | Eligibility, first-time participation and event logistics. | Uninspected |
-| [LA Hacks 2026 event page](https://landing.lahacks.com/) | Information about the 2026 event edition. | Uninspected |
-| [LA Hacks 2026 projects — Devpost](https://la-hacks-2026.devpost.com/) | Project submissions, descriptions, tracks and outcomes. | Uninspected |
-| [What is LA Hacks?](https://www.youtube.com/watch?v=rsvf--k5vc4) · LA Hacks | Official introduction to the event. | Uninspected |
-| [LA Hacks 2025: FREE FOOD!!!!](https://www.youtube.com/watch?v=4jQ2_47qymM) · Sean (SheepTester) | First-person participant vlog. | Uninspected |
-| [LA Hacks videos on YouTube](https://www.youtube.com/results?search_query=LA+Hacks+UCLA+hackathon) | Videos of LA Hacks events, participants and projects across years. | Uninspected |
-| [TreeHacks 2026 — official event site](https://2026.treehacks.com/) | Event information, format, tracks and participant support. | Uninspected |
-| [TreeHacks 2027 — official site](https://treehacks.com/) | Information about the upcoming event edition. | Uninspected |
-| [TreeHacks 2026 projects — Devpost](https://treehacks-2026.devpost.com/) | Project submissions, prizes and project artifacts. | Uninspected |
-| [Inside Stanford's Elite Student Hackathon (Full Documentary on TreeHacks 2026)](https://www.youtube.com/watch?v=wApaJjvNZFs) · freeCodeCamp.org | Participants, preparation, project selection, team strategy, mentoring, technical builds, event logistics, judging and organizing. | Uninspected |
-| [Inside America's Top Hackathon](https://www.youtube.com/watch?v=pabjPMpKIW8) · Soon | TreeHacks projects and participant activity. | Uninspected |
+| [Inside the World's Biggest Hackathon — Cal Hacks 2025](https://www.youtube.com/watch?v=3PD-vQbpwA8) · freeCodeCamp | Event documentary covering participants, projects, team formation, mentoring and event operations. | Uninspected |
+| [Inside a Hong Kong Hackathon](https://www.youtube.com/watch?v=FVN0t1vb7k8) · freeCodeCamp | Event-level view of an international 24-hour hackathon, including teams and judging. | Uninspected |
+| [I Won First Place at a Hackathon! Building an App in 7 hours](https://www.youtube.com/watch?v=GNcqD1FEGRo) · Jake Kang | First-person build account following one team's project from idea to submission. | Uninspected |
+
+## LA Hacks — UCLA
+
+| Reference | Description | Status |
+|---|---|---|
+| [Students build the future in 36 hours at LA Hacks](https://www.youtube.com/watch?v=Sfu7lssCdl0) · Daily Bruin | On-site reporting from the 2026 event; participants and project-building environment. | Uninspected |
+| [My Favorite Projects from LA's Biggest Hackathon](https://soontechnology.beehiiv.com/p/my-favorite-projects-from-la-s-biggest-hackathon-7a71) · Soon | Coverage of selected projects from LA Hacks, with demonstrations and creator commentary. | Uninspected |
+| [LA Hacks 2026 projects](https://la-hacks-2026.devpost.com/) · Devpost | Project submissions, demos, source repositories, tracks and winners. | Uninspected |
+| [LA Hacks 2025 projects](https://la-hacks-2025.devpost.com/) · Devpost | Previous year's submissions, project demos, judging criteria and outcomes. | Uninspected |
+| [LA Hacks — event design case study](https://christiangimber.com/la-hacks) · Christian Gimber | Organizer-side account of repositioning the event to attract participants beyond traditional computer-science backgrounds. | Uninspected |
+
+## TreeHacks — Stanford
+
+| Reference | Description | Status |
+|---|---|---|
+| [Inside Stanford's Elite Student Hackathon](https://www.youtube.com/watch?v=wApaJjvNZFs) · freeCodeCamp | Long-form documentary covering participant projects, team strategy, mentoring, technical builds, judging and event organization. | Uninspected |
+| [Inside America's Top Hackathon](https://www.youtube.com/watch?v=pabjPMpKIW8) · Soon | On-site project coverage and participant interviews from TreeHacks 2026. | Uninspected |
+| [TreeHacks 2026 projects](https://treehacks-2026.devpost.com/) · Devpost | Project submissions, demos, source repositories, prizes and winners. | Uninspected |
