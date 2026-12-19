@@ -9,7 +9,6 @@ Hackathons are short-horizon, team-based project competitions. Trace the whole e
 | [Inside the World's Biggest Hackathon — Cal Hacks 2025](https://www.youtube.com/watch?v=3PD-vQbpwA8) · freeCodeCamp | Large collegiate event; team formation and project variety; mentoring, volunteering, sponsorship, organizing; Wi-Fi and time pressure; demos and event logistics. | Uninspected |
 | [Inside a Hong Kong Hackathon](https://www.youtube.com/watch?v=FVN0t1vb7k8) · freeCodeCamp | International 24-hour event, teams, judging, finalist pitches and organizer context. | Uninspected |
 | [I Won First Place at a Hackathon! Building an App in 7 hours](https://www.youtube.com/watch?v=GNcqD1FEGRo) · Jake Kang | One team's compressed sequence from ideation through build, breakdowns, submission and judging; useful winner case, not representative by itself. | Uninspected |
-| [Microsoft Garage hackathon documentary](https://www.youtube.com/watch?v=) | Potential contrasting corporate/institutional format. | Verify exact video before use |
 
 ## Investigative questions
 
