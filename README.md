@@ -19,11 +19,6 @@ Initial reference landscapes:
 - [Systems builders](Traces/Computing.Systems_Builders.References.md)
 - [App developers](Traces/Software.App_Developers.References.md)
 - [Game studios](Traces/Games.Studio_Development.References.md)
-- [Competitive programming](Traces/Computing.Competitive_Programming.References.md)
-- [Hackathons](Traces/Computing.Hackathons.References.md)
-- [Robotics competitions](Traces/Engineering.Robotics_Competitions.References.md)
-- [CTF competitions](Traces/Security.CTF_Competitions.References.md)
-- [Frontier engineering challenges](Traces/Engineering.Frontier_Challenges.References.md)
-- [Science and research competitions](Traces/Science.Research_Competitions.References.md)
+- [Competitions](Traces/Competitions.References.md)
 
 Follow `Domain.Topic.Stage.md`. Add material incrementally; no obligation to complete all stages, label levels or assess the reader. Actual accounts and observable work are the primary reference surfaces; speculative pathways remain explicitly speculative.
