@@ -28,3 +28,4 @@
 | Nick Jizheng Li | [Youtube](https://www.youtube.com/watch?v=TXz-0UmI-Pc) | Watched | AI glasses with Lidar cane connected to Mistral |
 | Daksh Vohra | [Youtube](https://www.youtube.com/watch?v=pyUb7ptiY3E) | Watched | Robotics grants, papers and competitions in Shenzhen |
 | Aidan Johnston | [Youtube](https://www.youtube.com/watch?v=8gu9187rBmI) | Watched | Local model to judge and give scores to band competitions |
+| Rayed Chowdhury | [YouTube](https://www.youtube.com/watch?v=qK9ZrYGcfVc) · [Site](https://www.rayed.ch) | Watched | Learning how you communicate through tiktok feed, judging your presentation skills through video, MIT Sandbox–Funded Projects (Casava), Hackathon-Winning Apps (Synapse, Algora, Quarry, InstructifAI, Medify, FraxAI), MarketOwl, ttyl, Startup SWE (Hyphenate, Floqer) |
