@@ -26,3 +26,4 @@
 | Alex Piech | [Youtube](https://www.youtube.com/watch?v=KOJGuvgnWt8) | Watched | Tennis racquet stringing robot |
 | Chaitanya Gupta | [Youtube](https://www.youtube.com/watch?v=JPnvce0zsiY) | Watched ||
 | Nick Jizheng Li | [Youtube](https://www.youtube.com/watch?v=TXz-0UmI-Pc) | Watched | AI glasses with Lidar cane connected to Mistral |
+| Daksh Vohra | [Youtube](https://www.youtube.com/watch?v=pyUb7ptiY3E) | Watched | Robotics grants, papers and competitions in Shenzhen |
