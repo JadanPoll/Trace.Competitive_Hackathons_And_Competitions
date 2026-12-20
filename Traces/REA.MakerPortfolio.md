@@ -16,3 +16,4 @@
 | Ethan Gao | [YouTube](https://www.youtube.com/watch?v=EyAobHrquhg) | Watched? |
 | Aileen Marie | [YouTube](https://www.youtube.com/watch?v=exFLgmyEwjY) | Rewatch |
 | Alivia Chen | [YouTube](https://www.youtube.com/watch?v=PKPuBuUgRZY) | Unmarked |
+| Vaughn Khouri | [Youtube](https://www.youtube.com/watch?v=oFTlkiP--wI) | Watched |
