@@ -21,4 +21,5 @@
 | Rehaan Kadhar | [YouTube](https://www.youtube.com/watch?v=perUphST4l8) | Watched? | Voice Maze & Morse Robots, Multimodal Medical AI, Hypersonic CFD ML App, Peltier Water Condenser, Plasma Torch, Wind Tunnel, Full-Scale Experimental Aircraft Build |
 | Chris | [YouTube](https://www.youtube.com/watch?v=YzcKvWujLN8) | Watched | Omnidirectional Swerve Hoverboard (Polar Board), DIY CNC Router, FRC Cascading Lift & Chassis, FPV Racing Drones, Electric Skateboard |
 | Efe Eltutan | [YouTube](https://www.youtube.com/watch?v=IJgBDEvMW0A) | Watched | Drones, Speed Drone Racing, Farming Crop Spread Drones |
-| Feroze Ali | [Youtube](https://www.youtube.com/watch?v=qD0ou5gBV8c) | Watched | 100 Origami Designs, 100 3D printe designs, R2D2 bot! |
+| Feroze Ali | [Youtube](https://www.youtube.com/watch?v=qD0ou5gBV8c) | Watched | 100 Origami Designs, 100 3D printed designs, R2D2 bot! |
+| Eric Segrest | [Youtube](https://www.youtube.com/watch?v=IwjO7YZUlG4) | Watched | Visual and 3D and mechanics graphing in desmos|
