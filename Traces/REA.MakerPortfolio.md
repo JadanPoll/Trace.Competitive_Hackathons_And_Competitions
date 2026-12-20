@@ -15,7 +15,7 @@
 | Chaeyun Jung | [YouTube](https://www.youtube.com/watch?v=IyDp4R_OC9I) | Watched | AI Reasoning Research, Competition Robotics, F1 STEM Racing CNC Car, Drowsy-Driver Detection AI, Welded Full-Size Electric Car |
 | Ethan Gao | [YouTube](https://www.youtube.com/watch?v=EyAobHrquhg) | Watched? | Differential Swerve Chassis, Mechanical Integrator, Polar Plotter, CoreXY Claw Machine, Cycloidal Gearbox, Physics Simulations, 5-Axis 3D Printer & Slicer |
 | Aileen Marie | [YouTube](https://www.youtube.com/watch?v=exFLgmyEwjY) | Rewatch | 3D Virtual Cheerleading Game (Blender/Lua), Custom Dream PC Builds, Autonomous Concept Car (CAT-1), Architectural Pier & Exhibition Design |
-| Alivia Chen | [YouTube](https://www.youtube.com/watch?v=PKPuBuUgRZY) | Unmarked | RC Shopping Cart (ODrive), 3D-Printed Mechanical Clock, CNC-Milled Tic-Tac-Toe Mechanism, 10-ft Playable Cardboard Piano |
+| Alivia Chen | [YouTube](https://www.youtube.com/watch?v=PKPuBuUgRZY) | Watched | RC Shopping Cart (ODrive), 3D-Printed Mechanical Clock, CNC-Milled Tic-Tac-Toe Mechanism, 10-ft Playable Cardboard Piano |
 | Vaughn Khouri | [YouTube](https://www.youtube.com/watch?v=oFTlkiP--wI) | Watched | Air Rocket Cannon, DIY Zipline, FRC Robots, 45-mph Welded Go-Kart, Electromagnetic Shield & Props, Power-Generating Seesaw, Portable Suction Cable Workout Machine |
 | Yifei Yang | [YouTube](https://www.youtube.com/watch?v=GEnvBY84Z3o) | Watched | Autonomous FRC Robot, Topology-Optimized Quadruped Robot (Inverse Kinematics) |
 | Rehaan Kadhar | [YouTube](https://www.youtube.com/watch?v=perUphST4l8) | Watched? | Voice Maze & Morse Robots, Multimodal Medical AI, Hypersonic CFD ML App, Peltier Water Condenser, Plasma Torch, Wind Tunnel, Full-Scale Experimental Aircraft Build |
