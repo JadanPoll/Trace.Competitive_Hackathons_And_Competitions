@@ -17,3 +17,4 @@
 | Aileen Marie | [YouTube](https://www.youtube.com/watch?v=exFLgmyEwjY) | Rewatch |
 | Alivia Chen | [YouTube](https://www.youtube.com/watch?v=PKPuBuUgRZY) | Unmarked |
 | Vaughn Khouri | [Youtube](https://www.youtube.com/watch?v=oFTlkiP--wI) | Watched |
+| Yifei Yang | [Youtube](https://www.youtube.com/watch?v=GEnvBY84Z3o) | Watched |
