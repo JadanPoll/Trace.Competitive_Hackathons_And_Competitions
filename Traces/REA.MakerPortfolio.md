@@ -36,3 +36,4 @@
 | Grant M. | [Youtube](https://www.youtube.com/watch?v=9eyXD_H2XpY) | Watched | FPV drone, robotic arm |
 | Ethan Chu | [Youtube](https://www.youtube.com/watch?v=M51N6nJA-Ss) | Watched | RC car and Boeing RC Jet |
 | Aaron Becker | [Youtube](https://www.youtube.com/watch?v=2sOGvDlVT1Q) | Watched | Active control for rocket thrust exhaust |
+| Yoraish | [Youtube](https://www.youtube.com/watch?v=0IWyLvXclcs) | Watched | RC car that runs alongside runner, dabbled in drones, electric longboard, electric scooter |
