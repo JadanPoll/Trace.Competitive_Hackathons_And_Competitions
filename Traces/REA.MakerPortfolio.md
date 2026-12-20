@@ -32,3 +32,5 @@
 | “Wide” | [Youtube](https://www.youtube.com/watch?v=t549xUA0uws) | Watched | USACO Silver, minecraft, graphics shaders and pipelines |
 | Erica Wang | [Youtube](https://www.youtube.com/watch?v=TkrHe-6o2Wk) | Watched | Many Hackathons |
 | Sebastian Kazakov | [Youtube](https://www.youtube.com/watch?v=asbkl71LUnA) | Watched | Loll, scarecrow animatronics. Quadrupled dog that protects chickens |
+| Waggle6Points | [Youtube](https://www.youtube.com/watch?v=Ray13Mb3YrY) | Watched | Running hand tracker Perf Board then PCB, study tracker |
+| Grant M. | [Youtube](https://www.youtube.com/watch?v=9eyXD_H2XpY) | Watched | FPV drone, robotic arm |
