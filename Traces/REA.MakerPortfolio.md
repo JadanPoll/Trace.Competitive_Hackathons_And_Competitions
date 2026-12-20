@@ -24,3 +24,4 @@
 | Feroze Ali | [Youtube](https://www.youtube.com/watch?v=qD0ou5gBV8c) | Watched | 100 Origami Designs, 100 3D printed designs, R2D2 bot! |
 | Eric Segrest | [Youtube](https://www.youtube.com/watch?v=IwjO7YZUlG4) | Watched | Visual and 3D and mechanics graphing in desmos|
 | Alex Piech | [Youtube](https://www.youtube.com/watch?v=KOJGuvgnWt8) | Watched | Tennis racquet stringing robot |
+| Chaitanya Gupta | [Youtube](https://www.youtube.com/watch?v=JPnvce0zsiY) | Watched ||
