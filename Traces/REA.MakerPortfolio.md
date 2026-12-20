@@ -1,7 +1,7 @@
 # REA · Maker portfolio
 
-| Creator | Video | Viewing status |
-|---|---|---|
+| Creator | Video | Viewing status | Description |
+|---|---|---|——|
 | jamesmakes29 | [YouTube](https://www.youtube.com/watch?v=X6K9KkSmPtE) | Watched |
 | Arjun Dasari | [YouTube](https://www.youtube.com/watch?v=cC6T4I2BRl4) | Watched |
 | Ryker | [YouTube](https://www.youtube.com/watch?v=vL_A7GCLd5U) | Watched |
