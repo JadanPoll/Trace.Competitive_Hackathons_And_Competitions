@@ -30,3 +30,4 @@
 | Aidan Johnston | [Youtube](https://www.youtube.com/watch?v=8gu9187rBmI) | Watched | Local model to judge and give scores to band competitions |
 | Rayed Chowdhury | [YouTube](https://www.youtube.com/watch?v=qK9ZrYGcfVc) · [Site](https://www.rayed.ch) | Watched | Learning how you communicate through tiktok feed, judging your presentation skills through video, MIT Sandbox–Funded Projects (Casava), Hackathon-Winning Apps (Synapse, Algora, Quarry, InstructifAI, Medify, FraxAI), MarketOwl, ttyl, Startup SWE (Hyphenate, Floqer) |
 | “Wide” | [Youtube](https://www.youtube.com/watch?v=t549xUA0uws) | Watched | USACO Silver, minecraft, graphics shaders and pipelines |
+| Erica Wang | [Youtube](https://www.youtube.com/watch?v=TkrHe-6o2Wk) | Watched | Many Hackathons |
