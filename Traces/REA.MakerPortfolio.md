@@ -34,3 +34,4 @@
 | Sebastian Kazakov | [Youtube](https://www.youtube.com/watch?v=asbkl71LUnA) | Watched | Loll, scarecrow animatronics. Quadrupled dog that protects chickens |
 | Waggle6Points | [Youtube](https://www.youtube.com/watch?v=Ray13Mb3YrY) | Watched | Running hand tracker Perf Board then PCB, study tracker |
 | Grant M. | [Youtube](https://www.youtube.com/watch?v=9eyXD_H2XpY) | Watched | FPV drone, robotic arm |
+| Ethan Chu | [Youtube](https://www.youtube.com/watch?v=M51N6nJA-Ss) | Watched | RC car and Boeing RC Jet |
