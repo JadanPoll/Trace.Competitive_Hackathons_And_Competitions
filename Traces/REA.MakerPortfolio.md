@@ -25,3 +25,4 @@
 | Eric Segrest | [Youtube](https://www.youtube.com/watch?v=IwjO7YZUlG4) | Watched | Visual and 3D and mechanics graphing in desmos|
 | Alex Piech | [Youtube](https://www.youtube.com/watch?v=KOJGuvgnWt8) | Watched | Tennis racquet stringing robot |
 | Chaitanya Gupta | [Youtube](https://www.youtube.com/watch?v=JPnvce0zsiY) | Watched ||
+| Nick Jizheng Li | [Youtube](https://www.youtube.com/watch?v=TXz-0UmI-Pc) | Watched | AI glasses with Lidar cane connected to Mistral |
