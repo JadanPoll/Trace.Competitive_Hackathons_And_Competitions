@@ -39,3 +39,4 @@
 | Yoraish | [Youtube](https://www.youtube.com/watch?v=0IWyLvXclcs) | Watched | RC car that runs alongside runner, dabbled in drones, electric longboard, electric scooter |
 | George Dan Chita | [Youtube](https://m.youtube.com/watch?v=bElERI55rg4&pp=0gcJCWcCo7VqN5tD) | Watched | just wowww… |
 | Hamza Naveed | [Youtube](https://www.youtube.com/watch?v=4uGGc9CEr0g) | Watched | |
+| Baran Orak | [Youtube](https://www.youtube.com/watch?v=1m8FNe_-LEU) | Watched | Makerspace go crazy |
