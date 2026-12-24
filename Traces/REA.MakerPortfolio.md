@@ -44,3 +44,4 @@
 | Abby Wei | [Youtube](https://www.youtube.com/watch?v=RYkFztT94IE) | Watched | Ocean engineering and harvesting energy as well a creating a “charging port” in the ocean by using a multi-fin bouyant structure. Also wowww |
 | Alexander Schultz | [Youtube](https://www.youtube.com/watch?v=o8dm0mW55Dw) | Watched | FIRST Robotics, open rocket software, airbrake rocket |
 | Austin Huang | [Youtube](https://www.youtube.com/watch?v=fFEkzCmOvI0) | Watched | Super cool! A 5-axis 3D printer allowing you to print curved surfaces naturally and even upside down! |
+| Luke Kode | [Youtube](https://www.youtube.com/watch?v=avULYKGE9Rc) | Watched | Motorized a boat, motorized a bike etc.
