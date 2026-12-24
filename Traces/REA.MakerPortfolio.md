@@ -46,3 +46,4 @@
 | Austin Huang | [Youtube](https://www.youtube.com/watch?v=fFEkzCmOvI0) | Watched | Super cool! A 5-axis 3D printer allowing you to print curved surfaces naturally and even upside down! |
 | Luke Kode | [Youtube](https://www.youtube.com/watch?v=avULYKGE9Rc) | Watched | Motorized a boat, motorized a bike etc. |
 | Saptarshi | [Youtube](https://www.youtube.com/watch?v=TB3pZs0vu2E) | Watched | Origami, glasses with external screen for the death |
+| Noah Pang | [Youtube](https://www.youtube.com/watch?v=NK_rEn6OPlo) | Watched | Superbly cool, woodwork, algae farms, motorized boat, investigating food production in plants using leaf mounted LEDs, Water-propulsion. y electromagnets, inspired by jellyfish |
