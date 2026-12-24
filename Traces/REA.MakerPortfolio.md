@@ -41,3 +41,4 @@
 | Hamza Naveed | [Youtube](https://www.youtube.com/watch?v=4uGGc9CEr0g) | Watched | |
 | Baran Orak | [Youtube](https://www.youtube.com/watch?v=1m8FNe_-LEU) | Watched | Makerspace go crazy |
 | Joseph “Thorium” Wynn | [Youtube](https://www.youtube.com/watch?v=QS2XFvxLMhs) | Watched | First robotics video essay about various failures in actual competition snd how they actively addressed and fixed it |
+| Abby Wei | [Youtube](https://www.youtube.com/watch?v=RYkFztT94IE) | Watched | Ocean engineering and harvesting energy as well a creating a “charging port” in the ocean by using a multi-fin bouyant structure. Also wowww |
