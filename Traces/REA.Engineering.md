@@ -12,3 +12,6 @@
 | **Experimental intelligence** | Design inexpensive experiments that resolve consequential uncertainties
 | **Aesthetic judgement** | Study elegant, intuitive and economical designs |
 | **Implementation fluency** | Reduce the distance between imagining something and making it work ( or as i like to say, how tight can you make the feedback loop? )  |
+
+
+Hunt for books that expand your vocabulary to even think or have ideas.
