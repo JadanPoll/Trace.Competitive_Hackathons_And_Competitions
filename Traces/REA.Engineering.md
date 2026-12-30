@@ -1,7 +1,7 @@
 # On Becoming an Extraordinarily Creative Engineer
 
 | Capability | How to develop it |
-|  --- | --- |
+|  :--- | :--- |
 | **Mechanistic imagination** | Study how thousands of physical and computational mechanisms work |
 | **Compositional creativity** | Combine mechanisms from seemingly unrelated domains |
 | **Problem discovery** | Observe inconveniences, limitations and unrealized possibilities |
