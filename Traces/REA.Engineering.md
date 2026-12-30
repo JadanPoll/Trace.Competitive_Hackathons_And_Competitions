@@ -1,5 +1,7 @@
 # Engineering Polymathy: On Becoming an Extraordinarily Creative Engineer
 
+<summary>Originating question</summary>
+<details>I want to become the most creative engineer in the world. What.must i do? Are there books i should read? Content i should consume en masse and daily?</details>
 | Capability | How to develop it |
 |  :--- | :--- |
 | **Mechanistic imagination** | Study how thousands of physical and computational mechanisms work |
