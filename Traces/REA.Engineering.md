@@ -1,4 +1,4 @@
-# On Becoming an Extraordinarily Creative Engineer
+# Engineering Polymathy: On Becoming an Extraordinarily Creative Engineer
 
 | Capability | How to develop it |
 |  :--- | :--- |
