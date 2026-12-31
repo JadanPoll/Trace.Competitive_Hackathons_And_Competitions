@@ -59,8 +59,8 @@ Hunt for books that expand your vocabulary to even think or have ideas.
 
 
 ## Other minor notes  
-### Study obscure inventions: Forgotten patents, failed products, historical machinery and experimental research
-### Complete ambitious integrated systems: Building constituent capabilities is valuable but integrating them into a reliable useful system develops another class of engineering intelligence entirely! Or so im told.
+ *Study obscure inventions*: Forgotten patents, failed products, historical machinery and experimental research
+ *Complete ambitious integrated systems*: Building constituent capabilities is valuable but integrating them into a reliable useful system develops another class of engineering intelligence entirely! Or so im told.
 <details>
   <summary>TLDR :)</summary>
   - Consume engineering at industrial scale
