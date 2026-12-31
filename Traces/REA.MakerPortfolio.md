@@ -50,3 +50,4 @@
 | Neil Goradia | [Youtube](https://www.youtube.com/watch?v=tSVEC1NWmSY) [Blog](https://neilblog4.wordpress.com) | Watched | All about building a robotic arm |
 | Emre Gots | [Youtube](https://www.youtube.com/watch?v=RUTALk4z3qY) [Website](https://emregots.com) | Watched | Fantastic! Glove IMU controlled drons and robots, Columbia Fab Lab Maker Conference, LaiRA, AI Powered Robot, Bird Impact Reduction via Directional Sonar, Seaswap - Smart Recycling, Trash to Cash, Magnetic arthritis and a bunch other electronics toys |
 | Francis Fokoe | [Youtube](https://www.youtube.com/watch?v=90Srv5Ga5Hw) | Watched | |
+| Alex ZHang | [Youtube](https://www.youtube.com/watch?v=rUiXlG6nkDM) | Watched | |
