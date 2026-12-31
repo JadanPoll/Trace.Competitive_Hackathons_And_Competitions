@@ -2,3 +2,4 @@ https://www.youtube.com/watch?v=6N-qmYVn9Y8
 trace.pentesters and pentesting
 
 hmm, lets look into AI giving me  "schedule" or daily training "drills" based on these.
+Assets/chatgpt_training_allocation_suggestion.png
