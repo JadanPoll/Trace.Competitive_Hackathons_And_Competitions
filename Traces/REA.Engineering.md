@@ -56,3 +56,14 @@ Hunt for books that expand your vocabulary to even think or have ideas.
 - 52 reverse engineering investigations  
 - 12 working prototypes  
 - 4 substantial integrated inventions
+
+<details>
+  <summary>TLDR :)</summary>
+  - Consume engineering at industrial scale
+  - Practice invention deliberately
+  -  Develop implementation depth
+  - Seek unfamiliar mechanisms
+  - Combine across disciplines
+  - Tighten the loop from imagination to physical reality (especially with the immense gifts of AI!)
+</details>
+
