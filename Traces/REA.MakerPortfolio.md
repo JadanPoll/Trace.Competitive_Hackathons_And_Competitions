@@ -3,7 +3,7 @@
 | Creator | Video | Viewing status | Description |
 |---|---|---|---|
 | jamesmakes29 | [YouTube](https://www.youtube.com/watch?v=X6K9KkSmPtE) | Watched | 3D Printer Upgrades, Nitinol Soft Robotics Arm, Titan Airship CAD, Belt-Driven Mechanical Integrator, Folding CoreXY 3D Printer, Accessible Switch Hardware |
-| Arjun Dasari | [YouTube](https://www.youtube.com/watch?v=cC6T4I2BRl4) | Watched | ⚠️ Mismatched link (points to Nic Vandewetering's 10-hour OpenGame Jam livestream) |
+| Arjun Dasari | [Youtube](https://www.youtube.com/watch?v=gOZvkRSYItI) | Watched | Robotics competitions as well as roboticizing a wet lab project |
 | Ryker | [YouTube](https://www.youtube.com/watch?v=vL_A7GCLd5U) | Watched | Rocket Engine, Racing Drone Vision, Hybrid Vehicle Docking Gear, CNC Foamboard Cutter, AR Hand-Tracking Robot Arm, Assistive Robo-Walker, Distributed Robot Swarm |
 | Amey Mishra | [YouTube](https://www.youtube.com/watch?v=ypSiJf5eSdo) | Watched | FTC Robots, Autonomous Lawnmower, Mapping Drone, Electric Car, Model Rockets, 55-DOF Tendon-Driven Humanoid Robot (Hyperion) |
 | Umit | [YouTube](https://www.youtube.com/watch?v=SsYbT_QA9zc) | Watched | TVC Self-Landing Rocket, Custom Flight Computer PCB, FRC Swerve Wheel & Mechanisms, Wind Tunnel, HHO Generator |
