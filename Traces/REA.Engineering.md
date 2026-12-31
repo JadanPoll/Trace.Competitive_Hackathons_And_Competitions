@@ -47,3 +47,12 @@ Hunt for books that expand your vocabulary to even think or have ideas.
 | Regulate | Compute | Couple |
 | Switch | Adapt | Fabricate |
 
+
+
+## Pseudo-"ambitious" annual target  
+1000 mechanisms encountered  
+365 original invention sketches  
+100 practical experiments  
+52 reverse engineering investigations  
+12 working prototypes  
+4 substantial integrated inventions
