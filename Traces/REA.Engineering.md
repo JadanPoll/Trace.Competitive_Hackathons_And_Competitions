@@ -23,6 +23,21 @@ I want to become the most creative engineer in the world. What.must i do? Are th
 
 Hunt for books that expand your vocabulary to even think or have ideas.
 
+## Focused training of creativity as an actual skill
+| Dimension | For-instance |
+| --- | --- |
+| Mechanism substitution | Design a robot without conventional electric motors |
+| Constraint elimination | Make a keyboard without physical keys |
+| Functional decomposition | Decompose Spider-Man's web shooters into independently realizable capabilities |
+| Cross-domain transfer | Apply cache replacement strategies to physical warehouse organization |
+| Extreme resourcefulness | Build a useful sensor using $5 of components |
+| Reverse engineering | Predict how a device works before disassembling it, then disassemble it! |
+| Alternative generation | Find ten mechanisms for opening a door automatically |
+| Invention reconstruction | Read a patent's objective and invent your own solution before viewing its diagrams (oof, this sounds pretty brutal to do |
+| Technology forecasting | Ask what becomes possible if batteries becomes ten times lighter (ok! This is creatively cool!) |
+| Minimal realization | Reproduce the most interesting capability of an expensive system using cheap components |
+| Accidental discovery | Experiment with a physical phenomenon without a predetermined application |
+| Problem inversion | Instead of making a robot more intelligent make its environment easier to navigate(lol, ok this is a bad example of that) |
 ## Engineering Primitives 
 ||||
 | --- | --- | --- |
