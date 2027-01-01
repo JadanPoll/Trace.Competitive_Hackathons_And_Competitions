@@ -5,4 +5,4 @@ hmm, lets look into AI giving me  "schedule" or daily training "drills" based on
 Assets/chatgpt_training_allocation_suggestion.png
 
 
-perhaps using a tree of difficulty of questions for effecient aspirational readthrough? like for every 20 AMC 10 questions, do 10 AM 12, 2 AIME and perhaps 1 IMO? this can be done for other olympiads and fields of course
+perhaps using a tree of difficulty of questions for effecient aspirational readthrough? like for every 20 AMC 10 questions, do 10 AM 12, 2 AIME and perhaps 1 IMO? this can be done for other olympiads and fields of course. This prevents me at least from "blowing" the whole day on a bunch of problem but of the same difficulty.
